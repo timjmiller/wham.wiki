@@ -1,7 +1,7 @@
 ## High priority (before CAPAM)
 
 1. ~~Ability to estimate Ecov_obs_sigma (1 val shared, each obs, each obs as RE)~~
-2. Simulate Ecov
+2. ~~Simulate Ecov~~
 3. Forecasting/projections
 4. Automated testing (test that models give correct answer on sim data)
 5. AR-k Ecov process
