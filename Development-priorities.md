@@ -11,7 +11,7 @@
 6. Time-varying selectivity ([ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying))
 7. Paper 1: Simulation study (outline, lit review)
 8. Spatial EOF
-9. Ecov-Mortality (GSI fluke, O'Leary et al. 2019)
+9. Ecov mortality (lines 1105-1121 ssm_10_rev.tpl, GSI fluke, O'Leary et al. 2019)
 
 ## Future?
 
