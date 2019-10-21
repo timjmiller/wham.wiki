@@ -7,6 +7,7 @@
   * Recruitment options
   * Plotting
   * Check ref point calcs
+  * Add vignette
 
 4. Automated testing (test that models give correct answer on sim data)
 
