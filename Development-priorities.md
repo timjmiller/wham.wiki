@@ -4,11 +4,11 @@
 2. ~~Simulate Ecov~~
 3. Forecasting/projections
 
-  * Recruitment options
-  * Plotting
-  * Check ref point calcs
-  * Add vignette
-  * Specify Ecov option
+    * Recruitment options
+    * Plotting
+    * Check ref point calcs
+    * Add vignette
+    * Specify Ecov option
 
 4. Automated testing (test that models give correct answer on sim data)
 
