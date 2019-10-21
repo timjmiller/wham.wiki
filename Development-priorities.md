@@ -3,11 +3,16 @@
 1. ~~Ability to estimate Ecov_obs_sigma (1 val shared, each obs, each obs as RE)~~
 2. ~~Simulate Ecov~~
 3. Forecasting/projections
+
+  * Recruitment options
+  * Plotting
+  * Check ref point calcs
+
 4. Automated testing (test that models give correct answer on sim data)
-5. AR-k Ecov process
 
 ## Next steps
 
+5. AR-k Ecov process
 6. Time-varying selectivity ([ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying))
 7. Paper 1: Simulation study (outline, lit review)
 8. Spatial EOF
