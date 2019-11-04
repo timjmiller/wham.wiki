@@ -5,7 +5,7 @@
 3. Forecasting/projections
 
     * ~~Recruitment options~~
-    * Plotting
+    * ~~Plotting~~
     * ~~Check ref point calcs~~
     * Add vignette
     * ~~Specify Ecov option~~
