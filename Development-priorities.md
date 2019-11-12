@@ -2,12 +2,12 @@
 
 1. ~~Ability to estimate Ecov_obs_sigma (1 val shared, each obs, each obs as RE)~~
 2. ~~Simulate Ecov~~
-3. Forecasting/projections
+3. ~~Forecasting/projections~~
 
     * ~~Recruitment options~~
     * ~~Plotting~~
     * ~~Check ref point calcs~~
-    * Add vignette
+    * ~~Add vignette~~
     * ~~Specify Ecov option~~
 
 4. Automated testing
