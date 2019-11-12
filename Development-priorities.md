@@ -22,6 +22,8 @@
 
 ## Future?
 
+* specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
+* toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)
 * Shiny interface
 * JSON input
 * Static webpage, [pkgdown](https://pkgdown.r-lib.org/)
