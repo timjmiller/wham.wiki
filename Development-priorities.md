@@ -10,7 +10,7 @@
     * ~~Add vignette~~
     * ~~Specify Ecov option~~
 
-4. Automated testing
+4. ~~Automated testing~~
 
 ## Next steps
 
