@@ -10,7 +10,7 @@
 
 4. ~~Automated testing~~
 5. ~~Time-varying selectivity (none, iid, ar1_a, ar1_y, 2dar1)~~
-6. Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)
+6. ~~Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)~~
 7. 2D AR1 deviations on NAA (Haikun's draft)
 8. 2D AR1 deviations on M (CAPAM)
 9. Paper 1: Simulation tests + model description
