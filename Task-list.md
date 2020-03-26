@@ -13,9 +13,9 @@
 6. ~~Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)~~
 7. ~~2D AR1 deviations on M~~
 8. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
-9. 2D AR1 deviations on NAA (Haikun's draft)
-10. 2D AR1 deviations on q
-11. Paper 1: Simulation tests + model description
+9. Time-varying / Ecov effects on NAA (Haikun's draft)
+10. Time-varying / Ecov effects on q
+11. Paper 1: Simulation tests + model description (CAPAM special issue)
 12. Spatial EOF 
 13. OSA residuals for age compositions
 14. Case studies
