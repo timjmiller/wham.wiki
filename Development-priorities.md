@@ -11,13 +11,14 @@
 4. ~~Automated testing~~
 5. ~~Time-varying selectivity (none, iid, ar1_a, ar1_y, 2dar1)~~
 6. ~~Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)~~
-7. 2D AR1 deviations on NAA (Haikun's draft)
-8. 2D AR1 deviations on M (CAPAM)
-9. Paper 1: Simulation tests + model description
-10. Spatial EOF
-11. Ecov mortality (lines 1105-1121 ssm_10_rev.tpl, GSI fluke, O'Leary et al. 2019)
-12. OSA residuals for age compositions
-13. Case studies
+7. ~~2D AR1 deviations on M~~
+8. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
+9. 2D AR1 deviations on NAA (Haikun's draft)
+10. 2D AR1 deviations on q
+11. Paper 1: Simulation tests + model description
+12. Spatial EOF 
+13. OSA residuals for age compositions
+14. Case studies
 
 ## Future?
 
