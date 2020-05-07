@@ -13,7 +13,7 @@
 6. ~~Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)~~
 7. ~~2D AR1 deviations on M~~
 8. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
-9. Time-varying / Ecov effects on NAA (Haikun's draft)
+9. ~~Time-varying / Ecov effects on NAA~~
 10. Time-varying / Ecov effects on q
 11. Paper 1: Simulation tests + model description (CAPAM special issue)
 12. Spatial EOF 
@@ -24,7 +24,7 @@
 
 * AR-k Ecov process
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
-* toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)
+* ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
 * Shiny interface
 * JSON input
 * Static webpage, [pkgdown](https://pkgdown.r-lib.org/)
