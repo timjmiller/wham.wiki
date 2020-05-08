@@ -27,7 +27,7 @@
 * ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
 * Shiny interface
 * JSON input
-* Static webpage, [pkgdown](https://pkgdown.r-lib.org/)
+* ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
 * Ecov finer time step than pop model
 
