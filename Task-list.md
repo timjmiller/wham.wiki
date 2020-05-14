@@ -30,4 +30,5 @@
 * ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
 * Ecov finer time step than pop model
+* Ensemble function to combine multiple WHAM model fits
 
