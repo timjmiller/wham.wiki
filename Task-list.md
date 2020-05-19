@@ -14,16 +14,19 @@
 7. ~~2D AR1 deviations on M~~
 8. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
 9. ~~Time-varying / Ecov effects on NAA~~
-10. Time-varying / Ecov effects on q
-11. Paper 1: Simulation tests + model description (CAPAM special issue)
-12. Spatial EOF 
-13. OSA residuals for age compositions
-14. Case studies
-
-## Future?
-
-* AR-k Ecov process
+10. Paper 1: Simulation tests + model description (CAPAM special issue)
+11. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
+12. Paper 3: ICES time-varying selectivity
+* OSA residuals for age compositions
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
+* age comp model options in `prepare_wham_input()`
+
+## Future
+
+* Case studies
+* Spatial EOF 
+* Time-varying / Ecov effects on q
+* AR-k Ecov process
 * ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
 * Shiny interface
 * JSON input
@@ -31,4 +34,7 @@
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
 * Ecov finer time step than pop model
 * Ensemble function to combine multiple WHAM model fits
+* MSE functionality
+* Better summary text file
+* ICES data read in function
 
