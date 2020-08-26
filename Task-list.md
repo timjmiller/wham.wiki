@@ -20,10 +20,11 @@
 11. ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
 12. Paper 1: Simulation tests + model description (CAPAM special issue)
 13. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
+* fix error catching/reporting
 
 ## Medium-term
 
-* fix error catching/reporting
+* Travis CI
 * `self_test(mod, fix.re, n.sim)` function to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
 * OSA residuals for age compositions
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
