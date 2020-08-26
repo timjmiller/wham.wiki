@@ -17,6 +17,11 @@
 10. Paper 1: Simulation tests + model description (CAPAM special issue)
 11. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
 12. Paper 3: ICES time-varying selectivity
+
+## Medium-term
+
+* fix error catching/reporting
+* `self_test(mod, fix.re, n.sim)` function to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
 * OSA residuals for age compositions
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * age comp model options in `prepare_wham_input()`
