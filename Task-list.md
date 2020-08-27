@@ -21,6 +21,7 @@
 12. Paper 1: Simulation tests + model description (CAPAM special issue)
 13. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
 * fix error catching/reporting
+* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`
 
 ## Medium-term
 
