@@ -22,6 +22,7 @@
 13. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
 * fix error catching/reporting
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`
+* re-run all tests and confirm all pass
 
 ## Medium-term
 
