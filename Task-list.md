@@ -21,7 +21,6 @@
 12. Paper 1: Simulation tests + model description (CAPAM special issue)
 13. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
 * fix error catching/reporting
-* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`
 * re-run all tests and confirm all pass
 
 ## Medium-term
@@ -31,6 +30,7 @@
 * OSA residuals for age compositions
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * age comp model options in `prepare_wham_input()`
+* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
 
 ## Future
 
