@@ -18,8 +18,8 @@
 9. ~~Time-varying / Ecov effects on NAA~~
 10. ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
 11. ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
-12. Paper 1: Simulation tests + model description (CAPAM special issue)
-13. Paper 2: 2D AR1 on NAA vs. M (Haikun's draft) 
+12. Paper 1: Simulation tests + model description
+13. ~~Paper 2: 2D AR1 on NAA vs. M~~
 * fix error catching/reporting
 * re-run all tests and confirm all pass
 
@@ -35,12 +35,12 @@
 ## Future
 
 * Paper: ICES time-varying selectivity
-* Paper: Single species case studies
+* Paper: Single stock case studies (research tracks)
 * Paper: Multivariate Ecov (w/ EDAB)
 * Paper: Spatial EOF 
 * Paper: How much info does Ecov need to have to be useful (simulation study)
 * Time-varying / Ecov effects on q
-* Ecov process models (AR(k), Gaussian process, spline)
+* More Ecov process models (AR-k, Gaussian process, spline, ?)
 * Shiny interface
 * JSON input
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
