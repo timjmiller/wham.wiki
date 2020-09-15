@@ -40,6 +40,7 @@
 * Paper: Multivariate Ecov (w/ EDAB)
 * Paper: Spatial EOF 
 * Paper: How much info does Ecov need to have to be useful (simulation study)
+* Sparseness of models with `NAA_sig = 'rec'` (not all ages are RE)
 * Time-varying / Ecov effects on q
 * More Ecov process models (AR-k, Gaussian process, spline, ?)
 * Shiny interface
