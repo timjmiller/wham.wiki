@@ -31,6 +31,7 @@
 * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * age comp model options in `prepare_wham_input()`
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
+* option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
 
 ## Future
 
