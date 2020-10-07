@@ -18,13 +18,13 @@
 9. ~~Time-varying / Ecov effects on NAA~~
 10. ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
 11. ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
-12. Paper 1: Simulation tests + model description
+12. ~~Paper 1: Simulation tests + model description~~
 13. ~~Paper 2: 2D AR1 on NAA vs. M~~
-* fix error catching/reporting
-* re-run all tests and confirm all pass
+14. ~~re-run all tests and confirm all pass~~
 
 ## Medium-term
 
+* fix error catching/reporting
 * Travis CI
 * `self_test(mod, fix.re, n.sim)` function to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
 * OSA residuals for age compositions
