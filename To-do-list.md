@@ -24,6 +24,7 @@
 
 ## Medium-term
 
+* new vignettes: simulation self/cross tests (wham-sim), using WHAM as OM for MSE (index-based MG)
 * fix error catching/reporting
 * Travis CI
 * `self_test(mod, fix.re, n.sim)` function to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
