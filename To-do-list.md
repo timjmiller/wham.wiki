@@ -33,6 +33,7 @@
 * age comp model options in `prepare_wham_input()`
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
 * option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
+* `do.jitter` to re-run model using jittered initial parameter values
 
 ## Future
 
