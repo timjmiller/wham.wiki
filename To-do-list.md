@@ -24,16 +24,22 @@
 
 ## Medium-term
 
-* new vignettes: simulation self/cross tests (wham-sim), using WHAM as OM for MSE (index-based MG)
+* Vignettes: 
+  * simulation self/cross tests (wham-sim)
+  * using WHAM as OM for MSE (index-based MG)
+  * debugging wham models (do.fit=F)
+* Functions:
+  * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
+  * `do.jitter` to re-run model using jittered initial parameter values
+  * ensemble function to combine multiple WHAM model fits
 * fix error catching/reporting
 * Travis CI
-* `self_test(mod, fix.re, n.sim)` function to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
 * OSA residuals for age compositions
-* specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
-* age comp model options in `prepare_wham_input()`
+* `prepare_wham_input()` improvements:
+  * age comp model options
+  * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
 * option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
-* `do.jitter` to re-run model using jittered initial parameter values
 
 ## Future
 
@@ -45,11 +51,10 @@
 * Sparseness of models with `NAA_sig = 'rec'` (not all ages are RE)
 * Time-varying / Ecov effects on q
 * More Ecov process models (AR-k, Gaussian process, spline, ?)
+* Ecov finer time step than pop model
 * Shiny interface
 * JSON input
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
-* Ecov finer time step than pop model
-* Ensemble function to combine multiple WHAM model fits
 * MSE functionality
 * Better summary text file
 * Generalize function to read in data (format = ICES, ASAP3, ASAP4, SS, etc.)
