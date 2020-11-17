@@ -27,7 +27,8 @@
 * Vignettes: 
   * simulation self/cross tests (wham-sim)
   * using WHAM as OM for MSE (index-based MG)
-  * debugging wham models (do.fit=F)
+  * ~~debugging wham models (do.fit=F)~~
+  * redo ex1 to explore fit model object, rm m2-m4
 * Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
   * `do.jitter` to re-run model using jittered initial parameter values
