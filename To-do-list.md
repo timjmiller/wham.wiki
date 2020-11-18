@@ -36,9 +36,8 @@
 * fix error catching/reporting
 * Travis CI
 * OSA residuals for age compositions
-* `prepare_wham_input()` improvements:
-  * age comp model options
-  * specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
+* ~~`prepare_wham_input()` improvement: age comp model options~~
+* `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
 * option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
 
