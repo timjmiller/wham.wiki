@@ -1,3 +1,40 @@
+## Medium-term
+
+* Vignettes: 
+  * simulation self/cross tests (wham-sim)
+  * using WHAM as OM for MSE (index-based MG)
+  * ~~debugging wham models (do.fit=F)~~
+  * redo ex1 to explore fit model object, rm m2-m4
+* Functions:
+  * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
+  * `do.jitter` to re-run model using jittered initial parameter values
+  * ensemble function to combine multiple WHAM model fits
+  * MSE functionality
+* ~~fix error catching/reporting~~
+* OSA residuals for age compositions
+* ~~`prepare_wham_input()` improvement: age comp model options~~
+* `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
+* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
+* option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
+
+## Future
+
+* Paper: ICES time-varying selectivity
+* Paper: Single stock case studies (research tracks)
+* Paper: Multivariate Ecov (w/ EDAB)
+* Paper: Spatial EOF 
+* Paper: How much info does Ecov need to have to be useful (simulation study)
+* Sparseness of models with `NAA_sig = 'rec'` (not all ages are RE)
+* Time-varying / Ecov effects on q
+* More Ecov process models (AR-k, Gaussian process, spline, ?)
+* Ecov finer time step than pop model
+* Shiny interface
+* Travis CI
+* JSON input
+* Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
+* Better summary text file
+* Generalize function to read in data (format = ICES, ASAP3, ASAP4, SS, etc.)
+
 ## Before releasing v1.0
 
 1. ~~Ability to estimate Ecov_obs_sigma (1 val shared, each obs, each obs as RE)~~
@@ -21,40 +58,3 @@
 12. ~~Paper 1: Simulation tests + model description~~
 13. ~~Paper 2: 2D AR1 on NAA vs. M~~
 14. ~~re-run all tests and confirm all pass~~
-
-## Medium-term
-
-* Vignettes: 
-  * simulation self/cross tests (wham-sim)
-  * using WHAM as OM for MSE (index-based MG)
-  * ~~debugging wham models (do.fit=F)~~
-  * redo ex1 to explore fit model object, rm m2-m4
-* Functions:
-  * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
-  * `do.jitter` to re-run model using jittered initial parameter values
-  * ensemble function to combine multiple WHAM model fits
-* fix error catching/reporting
-* Travis CI
-* OSA residuals for age compositions
-* ~~`prepare_wham_input()` improvement: age comp model options~~
-* `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
-* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
-* option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
-
-## Future
-
-* Paper: ICES time-varying selectivity
-* Paper: Single stock case studies (research tracks)
-* Paper: Multivariate Ecov (w/ EDAB)
-* Paper: Spatial EOF 
-* Paper: How much info does Ecov need to have to be useful (simulation study)
-* Sparseness of models with `NAA_sig = 'rec'` (not all ages are RE)
-* Time-varying / Ecov effects on q
-* More Ecov process models (AR-k, Gaussian process, spline, ?)
-* Ecov finer time step than pop model
-* Shiny interface
-* JSON input
-* Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
-* MSE functionality
-* Better summary text file
-* Generalize function to read in data (format = ICES, ASAP3, ASAP4, SS, etc.)
