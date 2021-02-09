@@ -1,15 +1,15 @@
 ## Medium-term
 
 * Vignettes: 
-  * simulation self/cross tests (wham-sim)
-  * using WHAM as OM for MSE (index-based MG)
+  * simulation self/cross tests ([wham-sim](https://github.com/brianstock-NOAA/wham-sim/tree/master/code/bias_correct_oepe))
+  * using WHAM as OM for MSE ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
   * ~~debugging wham models (do.fit=F)~~
   * redo ex1 to explore fit model object, rm m2-m4
 * Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
   * `do.jitter` to re-run model using jittered initial parameter values
   * ensemble function to combine multiple WHAM model fits
-  * MSE functionality
+  * MSE functionality ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
 * ~~fix error catching/reporting~~
 * OSA residuals for age compositions
 * ~~`prepare_wham_input()` improvement: age comp model options~~
@@ -26,6 +26,7 @@
 * Paper: How much info does Ecov need to have to be useful (simulation study)
 * Sparseness of models with `NAA_sig = 'rec'` (not all ages are RE)
 * Time-varying / Ecov effects on q
+* Misspecified catch ([Perretti et al. 2020](https://academic.oup.com/icesjms/article-abstract/77/3/911/5804131))
 * More Ecov process models (AR-k, Gaussian process, spline, ?)
 * Ecov finer time step than pop model
 * Shiny interface
