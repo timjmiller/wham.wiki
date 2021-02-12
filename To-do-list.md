@@ -15,7 +15,7 @@
 * ~~`prepare_wham_input()` improvement: age comp model options~~
 * `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
 * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
-* option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 300KB vs. 42MB).
+* ~~option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 2MB vs. 35MB).~~ New `save.sdrep` option ([2f8875](https://github.com/timjmiller/wham/commit/2f8875323c0d6845a92444a9e7d4aaa92fe29d8d)).
 
 ## Future
 
