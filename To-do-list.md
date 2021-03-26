@@ -7,8 +7,9 @@
   * redo ex1 to explore fit model object, rm m2-m4
 * Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
-  * `do.jitter` to re-run model using jittered initial parameter values
+  * `do.jitter` to re-run model using jittered initial parameter values (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
   * ensemble function to combine multiple WHAM model fits
+  * ~~extend `compare_wham_models` to plot multiple WHAM (and ASAP3) model fits together~~
   * MSE functionality ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
 * ~~fix error catching/reporting~~
 * OSA residuals for age compositions
