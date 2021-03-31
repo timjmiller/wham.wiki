@@ -13,6 +13,7 @@
   * ensemble function to combine multiple WHAM model fits
   * ~~extend `compare_wham_models` to plot multiple WHAM (and ASAP3) model fits together~~
   * MSE functionality ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
+* describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)
 * ~~fix error catching/reporting~~
 * OSA residuals for age compositions
 * ~~`prepare_wham_input()` improvement: age comp model options~~
