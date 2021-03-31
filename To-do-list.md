@@ -5,6 +5,8 @@
   * using WHAM as OM for MSE ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
   * ~~debugging wham models (do.fit=F)~~
   * redo ex1 to explore fit model object, rm m2-m4
+  * compare ASAP and WHAM models using `compare_wham_models`
+  * describe each plot in `plot_wham_output`
 * Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
   * `do.jitter` to re-run model using jittered initial parameter values (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
