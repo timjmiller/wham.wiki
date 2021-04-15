@@ -7,20 +7,25 @@
   * redo ex1 to explore fit model object, rm m2-m4
   * compare ASAP and WHAM models using `compare_wham_models`
   * describe each plot in `plot_wham_output`, as Liz's [ASAPplots User Guide](https://raw.githubusercontent.com/wiki/cmlegault/ASAPplots/files/ASAP3_Plots_FYI_April_2014_FINAL.pdf)
-* Functions:
+* Features / Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
   * `do.jitter` to re-run model using jittered initial parameter values (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
   * ensemble function to combine multiple WHAM model fits
   * ~~extend `compare_wham_models` to plot multiple WHAM (and ASAP3) model fits together~~
   * MSE functionality ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
-* describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)
-* ~~fix error catching/reporting~~
-* OSA residuals for age compositions
-* ~~`prepare_wham_input()` improvement: age comp model options~~
-* `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
-* re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
-* ~~option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 2MB vs. 35MB).~~ New `save.sdrep` option ([2f8875](https://github.com/timjmiller/wham/commit/2f8875323c0d6845a92444a9e7d4aaa92fe29d8d)).
-* allow plotting of input data without model fit, i.e. modify `plot_wham_output` to work on output of `fit_wham(input, do.fit=F)`
+  * OSA residuals for age compositions
+  * modify output to be able to use functions from [`r4ss`](https://github.com/r4ss/r4ss) and [`ss3diags`](https://github.com/jabbamodel/ss3diags)
+* Workflow
+  * reduce runtime of tests (only optimize a couple models, for the rest just check NLL given par values)
+  * continuous integration
+  * describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)
+* Other / minor
+  * ~~fix error catching/reporting~~
+  * ~~`prepare_wham_input()` improvement: age comp model options~~
+  * `prepare_wham_input()` improvement: specify options using words instead of numbers (`recruit_model = "BevHolt"` instead of `3`)
+  * re-run $fn() to make `last.par` = `last.par.best` in `fit_tmb`?
+  * ~~option to save `summary(sdreport)` vs. `sdreport` to make saved models MUCH smaller (e.g. 2MB vs. 35MB).~~ New `save.sdrep` option ([2f8875](https://github.com/timjmiller/wham/commit/2f8875323c0d6845a92444a9e7d4aaa92fe29d8d)).
+  * allow plotting of input data without model fit, i.e. modify `plot_wham_output` to work on output of `fit_wham(input, do.fit=F)`
 
 ## Future
 
@@ -35,8 +40,6 @@
 * More Ecov process models (AR-k, Gaussian process, spline, ?)
 * Ecov finer time step than pop model
 * Shiny interface
-* Travis CI
-* JSON input
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
 * Better summary text file
 * Generalize function to read in data (format = ICES, ASAP3, ASAP4, SS, etc.)
@@ -55,12 +58,11 @@
 
 4. ~~Automated testing~~
 5. ~~Time-varying selectivity (none, iid, ar1_a, ar1_y, 2dar1)~~
-6. ~~Time-varying selectivity [ICES working group](https://github.com/ices-eg/wg_MGWG/tree/master/time-varying)~~
-7. ~~2D AR1 deviations on M~~
-8. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
-9. ~~Time-varying / Ecov effects on NAA~~
-10. ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
-11. ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
-12. ~~Paper 1: Simulation tests + model description~~
-13. ~~Paper 2: 2D AR1 on NAA vs. M~~
-14. ~~re-run all tests and confirm all pass~~
+6. ~~2D AR1 deviations on M~~
+7. ~~Ecov mortality (GSI, O'Leary et al. 2019)~~
+8. ~~Time-varying / Ecov effects on NAA~~
+9. ~~toggle NAA options with `prepare_wham_input` (`NAA_re = "none"`, `"rec"`, or `"all"`)~~
+10. ~~Static webpage, [pkgdown](https://pkgdown.r-lib.org/)~~
+11. ~~Paper 1: Simulation tests + model description~~
+12. ~~Paper 2: 2D AR1 on NAA vs. M~~
+13. ~~re-run all tests and confirm all pass~~
