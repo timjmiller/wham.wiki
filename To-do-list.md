@@ -5,7 +5,7 @@
   * using WHAM as OM for MSE ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
   * ~~debugging wham models (do.fit=F)~~
   * redo ex1 to explore fit model object, rm m2-m4
-  * compare ASAP and WHAM models using `compare_wham_models`
+  * ~~compare ASAP and WHAM models using `compare_wham_models`~~
   * describe each plot in `plot_wham_output`, as Liz's [ASAPplots User Guide](https://raw.githubusercontent.com/wiki/cmlegault/ASAPplots/files/ASAP3_Plots_FYI_April_2014_FINAL.pdf)
 * Features / Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
