@@ -18,7 +18,7 @@
 * Workflow
   * reduce runtime of tests (only optimize a couple models, for the rest just check NLL given par values)
   * continuous integration
-  * describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)
+  * ~~describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)~~
 * Other / minor
   * ~~fix error catching/reporting~~
   * ~~`prepare_wham_input()` improvement: age comp model options~~
