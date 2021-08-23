@@ -23,7 +23,7 @@ devtools::test() # if opened from wham source dir
 ```r
 devtools::document()
 ```
-6. Re-build vignettes and website. Do this using RStudio because it looks nicer for some reason.
+6. Re-build vignettes and website. Do this using RStudio because it looks nicer for some reason. To appear on the website, new vignettes and functions must be added to `/wham/pkgdown/_pkgdown.yml`. `/wham/pkgdown/index.md` is the home page on the website: https://timjmiller.github.io/wham/. `/wham/README.md` is the home page on Github: https://github.com/timjmiller/wham. These are basically the same except index.md allows you to embed the youtube video.
 ```r
 pkgdown::build_site()
 ```
