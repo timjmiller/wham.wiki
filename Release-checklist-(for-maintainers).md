@@ -19,15 +19,15 @@ git pull origin devel
 devtools::test() # if opened from wham source dir
 ```
 4. Update `NEWS.md`. New changes should have been added here as they accumulate, but double check. Add links to issues and commits (ideally).
-5. Check that new features are documented. Then update documentation
+5. Check that new features are documented. Confirm that the documentation can be built.
 ```r
 devtools::document()
 ```
-6. Re-build vignettes and website. Do this using RStudio because it looks nicer for some reason. To appear on the website, new vignettes and functions must be added to `/wham/pkgdown/_pkgdown.yml`. `/wham/pkgdown/index.md` is the home page on the website: https://timjmiller.github.io/wham/. `/wham/README.md` is the home page on Github: https://github.com/timjmiller/wham. These are basically the same except index.md allows you to embed the youtube video.
+6. Confirm that the vignettes and website can be built, and fix any issues. Do this using RStudio because it looks nicer for some reason. To appear on the website dropdown nav bar, new vignettes and functions must be added to `/wham/pkgdown/_pkgdown.yml`. `/wham/pkgdown/index.md` is the home page on the website: https://timjmiller.github.io/wham/. `/wham/README.md` is the home page on Github: https://github.com/timjmiller/wham. These are basically the same except index.md allows you to embed the youtube video, which looks kind of nice.
 ```r
 pkgdown::build_site()
 ```
-7. Increment version number in `DESCRIPTION`, e.g. `Version: 1.0.3.9000` becomes `Version: 1.0.4`
+7. Great, you are ready to release! Increment the version number in `DESCRIPTION`, e.g. `Version: 1.0.3.9000` becomes `Version: 1.0.4`
 8. Increment and date version number in `NEWS.md`, e.g. at the top,
 ```r
 wham 1.0.3.9000
@@ -38,24 +38,29 @@ becomes
 wham 1.0.4 (2021-05-03)
 =========================
 ```
-9. Commit and push to github, using a message like:
+9. Re-build the documentation and website. You should see the new release # on the main page. Do a final check.
+```r
+devtools::document()
+pkgdown::build_site()
+```
+10. Commit and push to github, using a message like:
 ```r
 git add -A
 git commit -m "version 1.0.4, update docs and site"
 git push origin devel
 ```
-10. Checkout master, merge in the changes from devel, and push
+11. Checkout master, merge in the changes from devel, and push
 ```r
 git checkout master
 git merge devel
 git push origin master
 ```
-11. Create a new release on github (Releases > Draft a new release). For the tag version and release title, put the new version number, e.g. v1.0.4. For the description, copy and paste the notes since the last release from `NEWS.md`. Publish!
-12. Checkout devel
+12. Create a new release on github (Releases > Draft a new release). For the tag version and release title, put the new version number, e.g. v1.0.4. For the description, copy and paste the notes since the last release from `NEWS.md`. Publish!
+13. Checkout devel
 ```r
 git checkout devel
 ```
-13. Increment the version number by `.9000` to indicate this is under development, it's like `v1.0.4+`. In `DESCRIPTION`, change `Version: 1.0.4` to `Version: 1.0.4.9000`. In `NEWS.md`, add a new header and a couple empty lines:
+14. Increment the version number by `.9000` to indicate this is under development, it's like `v1.0.4+`. In `DESCRIPTION`, change `Version: 1.0.4` to `Version: 1.0.4.9000`. In `NEWS.md`, add a new header and a couple empty lines:
 ```r
 wham 1.0.4.9000
 =========================
@@ -65,7 +70,7 @@ wham 1.0.4.9000
 wham 1.0.4 (2021-05-03)
 =========================
 ```
-14. Commit and push devel
+15. Commit and push devel
 ```r
 git add -A
 git commit -m "increment devel version"
