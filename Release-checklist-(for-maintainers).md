@@ -55,12 +55,13 @@ git checkout master
 git merge devel
 git push origin master
 ```
-12. Create a new release on github (Releases > Draft a new release). For the tag version and release title, put the new version number, e.g. v1.0.4. For the description, copy and paste the notes since the last release from `NEWS.md`. Publish!
-13. Checkout devel
+12. The website should now be updated, about 30 seconds after you push to master. Check that it has all your updates: https://timjmiller.github.io/wham/.
+13. Create a new release on github (Releases > Draft a new release). For the tag version and release title, put the new version number, e.g. v1.0.4. For the description, copy and paste the notes since the last release from `NEWS.md`. Publish!
+14. Checkout devel
 ```r
 git checkout devel
 ```
-14. Increment the version number by `.9000` to indicate this is under development, it's like `v1.0.4+`. In `DESCRIPTION`, change `Version: 1.0.4` to `Version: 1.0.4.9000`. In `NEWS.md`, add a new header and a couple empty lines:
+15. Increment the version number by `.9000` to indicate this is under development, it's like `v1.0.4+`. In `DESCRIPTION`, change `Version: 1.0.4` to `Version: 1.0.4.9000`. In `NEWS.md`, add a new header and a couple empty lines:
 ```r
 wham 1.0.4.9000
 =========================
@@ -70,7 +71,7 @@ wham 1.0.4.9000
 wham 1.0.4 (2021-05-03)
 =========================
 ```
-15. Commit and push devel
+16. Commit and push devel
 ```r
 git add -A
 git commit -m "increment devel version"
