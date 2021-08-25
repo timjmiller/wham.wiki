@@ -2,8 +2,8 @@
 
 * Vignettes: 
   * simulation self/cross tests ([wham-sim](https://github.com/brianstock-NOAA/wham-sim/tree/master/code/bias_correct_oepe))
-  * using WHAM as OM for MSE ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
-  * ~~debugging wham models (do.fit=F)~~
+  * ~~using WHAM as OM for MSE~~ ([ex10](https://timjmiller.github.io/wham/articles/ex10_om_mse.html))
+  * ~~debugging wham models~~ (`do.fit=F` implemented)
   * redo ex1 to explore fit model object, rm m2-m4
   * ~~compare ASAP and WHAM models using `compare_wham_models`~~
   * describe each plot in `plot_wham_output`, as Liz's [ASAPplots User Guide](https://raw.githubusercontent.com/wiki/cmlegault/ASAPplots/files/ASAP3_Plots_FYI_April_2014_FINAL.pdf)
@@ -12,13 +12,13 @@
   * `do.jitter` to re-run model using jittered initial parameter values (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
   * ensemble function to combine multiple WHAM model fits
   * ~~extend `compare_wham_models` to plot multiple WHAM (and ASAP3) model fits together~~
-  * MSE functionality ([index-based methods WG](https://github.com/cmlegault/IBMWG/blob/master/code/wham_mse_functions.R))
+  * ~~MSE functionality~~ (see new [ex10](https://timjmiller.github.io/wham/articles/ex10_om_mse.html))
   * OSA residuals for age compositions
   * modify output to be able to use functions from [`r4ss`](https://github.com/r4ss/r4ss) and [`ss3diags`](https://github.com/jabbamodel/ss3diags)
 * Workflow
   * reduce runtime of tests (only optimize a couple models, for the rest just check NLL given par values)
   * continuous integration
-  * ~~describe how to contribute (run tests and submit pull request), [example](https://jdblischak.github.io/workflowr/CONTRIBUTING.html)~~
+  * ~~describe how to contribute (run tests and submit pull request)~~ ([contributing guide now here](https://timjmiller.github.io/wham/CONTRIBUTING.html))
 * Other / minor
   * ~~fix error catching/reporting~~
   * ~~`prepare_wham_input()` improvement: age comp model options~~
@@ -42,7 +42,7 @@
 * Shiny interface
 * Comply with [FLOSS best practices](https://github.com/coreinfrastructure/best-practices-badge/blob/master/doc/criteria.md)
 * Better summary text file
-* Generalize function to read in data (format = ICES, ASAP3, ASAP4, SS, etc.)
+* Function to read in data from other formats (e.g. ICES, SS, etc.)
 
 ## Before releasing v1.0
 
