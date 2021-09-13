@@ -1,5 +1,23 @@
 ## Medium-term
 
+* Diagnostics as in [Carvalho et al. 2021](https://www.sciencedirect.com/science/article/pii/S0165783621000874):
+  1. Convergence:
+      - no pars at bound
+      - ~~final gradient < 1e-4~~
+      - ~~pos def Hessian~~
+      - no highly correlated pars (> 0.95)
+      - no pars with v high SE
+      - jittering doesn't change result (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
+  2. Fit
+      - no trends in residuals (runs test, loess)
+      - ~~QQ plot~~
+      - ~~outliers~~
+  3. Consistency
+      - ~~Mohn's rho SSB, F < 0.20~~
+      - R0 profile (data conflicts?)
+      - ASPM fits indices (indices are informative)
+  4. Prediction skill
+      - hindcast cross-validation
 * Vignettes: 
   * simulation self/cross tests ([wham-sim](https://github.com/brianstock-NOAA/wham-sim/tree/master/code/bias_correct_oepe))
   * ~~using WHAM as OM for MSE~~ ([ex10](https://timjmiller.github.io/wham/articles/ex10_om_mse.html))
@@ -9,7 +27,6 @@
   * describe each plot in `plot_wham_output`, as Liz's [ASAPplots User Guide](https://raw.githubusercontent.com/wiki/cmlegault/ASAPplots/files/ASAP3_Plots_FYI_April_2014_FINAL.pdf)
 * Features / Functions:
   * `self_test(mod, fix.re, n.sim)` to simulate data and refit. Output: bias plots, process error estimates, convergence rate.
-  * `do.jitter` to re-run model using jittered initial parameter values (see Chris Legault's [jitter ex](https://github.com/cmlegault/jitter))
   * ensemble function to combine multiple WHAM model fits
   * ~~extend `compare_wham_models` to plot multiple WHAM (and ASAP3) model fits together~~
   * ~~MSE functionality~~ (see new [ex10](https://timjmiller.github.io/wham/articles/ex10_om_mse.html))
