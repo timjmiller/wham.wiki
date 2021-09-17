@@ -32,6 +32,7 @@
   * ~~MSE functionality~~ (see new [ex10](https://timjmiller.github.io/wham/articles/ex10_om_mse.html))
   * OSA residuals for age compositions
   * modify output to be able to use functions from [`r4ss`](https://github.com/r4ss/r4ss) and [`ss3diags`](https://github.com/jabbamodel/ss3diags)
+  * age-0 recruitment (SSB_y affects R_y, frac_yr_recruit, ...)
 * Workflow
   * reduce runtime of tests (only optimize a couple models, for the rest just check NLL given par values)
   * continuous integration
