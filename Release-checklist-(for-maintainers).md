@@ -23,7 +23,7 @@ devtools::test() # if opened from wham source dir
 ```r
 devtools::document()
 ```
-6. Confirm that the vignettes and website can be built, and fix any issues. Do this using RStudio because it looks nicer for some reason. To appear on the website dropdown nav bar, new vignettes and functions must be added to `/wham/pkgdown/_pkgdown.yml`. `/wham/pkgdown/index.md` is the home page on the website: https://timjmiller.github.io/wham/. `/wham/README.md` is the home page on Github: https://github.com/timjmiller/wham. These are basically the same except index.md allows you to embed the youtube video, which looks kind of nice.
+6. Confirm that the vignettes and website can be built, and fix any issues. Do this using RStudio because it looks nicer for some reason. To appear on the website dropdown nav bar, new vignettes and functions must be added to `/wham/pkgdown/_pkgdown.yml`. `/wham/pkgdown/index.md` is the home page on the website: https://timjmiller.github.io/wham/. `/wham/README.md` is the home page on Github: https://github.com/timjmiller/wham. These are basically the same except index.md allows you to embed the youtube video, which looks kind of nice. If you have added a vignette and associated files in the `data` folder which are sourced in the Rmd file for the vignette, you may need to install wham from your local version of the repo.
 ```r
 pkgdown::build_site()
 ```
