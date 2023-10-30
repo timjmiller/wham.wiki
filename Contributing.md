@@ -37,8 +37,8 @@ wham.source.dir <- here()
 
 # confirm that the .cpp compiles and wham can be loaded
 pkgload::load_all(path = wham.source.dir)
-#If you are using Windows OS the above may fail with an error about files being to large or numerous. In such case
-pkgbuild::compile_dll(path = wham.source.dir, debug = FALSE) #will take some time when compilation is needed.
+# If you are using Windows OS the above may fail with an error about files being to large or numerous. In such case
+pkgbuild::compile_dll(path = wham.source.dir, debug = FALSE) # will take some time when compilation is needed.
 pkgload::load_all(path = wham.source.dir)
 
 # run all tests
