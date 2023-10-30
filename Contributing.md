@@ -32,10 +32,14 @@ git checkout -b <myfeature>
 ```console
 # install.packages("here")
 library(here)
+# If your current working directory is within the repo 
 wham.source.dir <- here()
 
 # confirm that the .cpp compiles and wham can be loaded
-devtools::load_all(path = wham.source.dir)
+pkgload::load_all(path = wham.source.dir)
+#If you are using Windows OS the above may fail with an error about files being to large or numerous. In such case
+pkgbuild::compile_dll(path = wham.source.dir, debug = FALSE) #will take some time when compilation is needed.
+pkgload::load_all(path = wham.source.dir)
 
 # run all tests
 devtools::test(pkg = wham.source.dir)
