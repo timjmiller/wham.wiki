@@ -47,6 +47,14 @@ devtools::test(pkg = wham.source.dir)
 ```
 9. Work on your feature branch, making changes to your local wham files. Periodically merge in updates from the upstream devel branch (#6 above). Try to maintain the current wham coding style.
 10. Add documentation, test(s), and a vignette if applicable.
+```console
+# Confirm that the documentation can be built.
+devtools::document(pkg = wham.source.dir)
+
+# Confirm that the vignettes and website can be built, and fix any issues. 
+pkgdown::build_site(pkg = wham.source.dir)
+```
+
 11. When your feature is finished, rerun the tests and verify that they pass (#8). Helpful scripts for testing and debugging are in the `inst/contribute/` folder. 
 12. Confirm your branch is up-to-date with the upstream devel.
 13. Commit your changes, and push your local branch to your forked repo (origin, not upstream)
