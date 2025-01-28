@@ -12,6 +12,7 @@ git pull origin devel
   * vignette code (`.Rmd` files in `vignettes/`)
   * plot files used by vignettes (`vignettes/exY_plots/`)
   * data files used by vignettes (`data/`)
+  * creation of plot and data files used by vignettes (`inst/contribute/copy_exY.R`)
   * test code should be consistent with example scripts (`tests/testthat/`)
   * test results (`inst/extdata/exY_test_results.rds`)
 3. Confirm that all tests pass
