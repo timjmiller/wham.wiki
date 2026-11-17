@@ -2,7 +2,7 @@ Thank you for your interest in contributing to WHAM!
 
 We welcome simple documentation and bug fixes as well as more substantive code contributions, such as new features. Our current ideas for improving WHAM are on the [to do list](https://github.com/timjmiller/wham/wiki/To-do-list). If you would like to tackle something larger than a bug fix, please file an [Issue](https://github.com/timjmiller/wham/issues) to discuss and make sure we are not working on it already.
 
-We reserve the **master** branch for *stable, tagged [releases](https://github.com/timjmiller/wham/releases)*. The **devel** branch contains *unstable but tested* updates. We create additional, temporary branches to develop and test larger updates before merging them into devel. While working on a temporary branch, we semi-regularly pull updates from devel to deal with merge conflicts as soon as possible.
+We reserve the **master** and **devel** branches for tests releases. When significant changes are made a tagged [releases](https://github.com/timjmiller/wham/releases) is made. We create additional, temporary branches to develop and test larger updates before merging them into **devel** and **master** banches. While working on a temporary branch, we semi-regularly pull updates from devel to deal with merge conflicts as soon as possible.
 
 If you wish to contribute, please use the NOAA Fisheries Toolbox suggested workflow, summarized below. [This page](https://github.com/nmfs-fish-tools/Resources/blob/master/CONTRIBUTING.md) has further guidance and resources. This "fork-and-branch" workflow is described in more detail [here](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/).
 
@@ -24,7 +24,7 @@ git checkout devel
 git fetch upstream
 git merge upstream/devel
 ``` 
-7. Create a new branch for your change with a meaningful name, e.g. `selftest` to add a function to simulate data from a fit model and refit.
+7. Create a new branch for your change with a meaningful name, e.g. `CKMR` to add close-kin mark-recapture methods to inform estimation of population dynamics.
 ```console
 git checkout -b <myfeature>
 ```
